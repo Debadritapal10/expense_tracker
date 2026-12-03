@@ -20,7 +20,7 @@ cd expense_tracker
 python main.py
 
 # What I learned:
-Opening and closing files
-Reading and writing files
-Dictionary
-Loops and conditional statements
+1.Opening and closing files
+2.Reading and writing files
+3.Dictionary
+4.Loops and conditional statements
