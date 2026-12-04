@@ -20,7 +20,7 @@ cd expense_tracker
 python main.py
 
 # What I learned:
-1.Opening and closing files
-2.Reading and writing files
+1.Variable and fundamentals
+2.Type conversion and List
 3.Dictionary
 4.Loops and conditional statements
